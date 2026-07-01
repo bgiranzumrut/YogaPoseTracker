@@ -1,0 +1,16 @@
+﻿# Build result
+bin/
+obj/
+
+# Database files
+
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio
+.vs/
+*.user
+
+# Rider
+.idea/
